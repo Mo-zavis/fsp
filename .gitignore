@@ -1,0 +1,20 @@
+# Design documents & reference files
+*.docx
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Temp files
+/tmp/
